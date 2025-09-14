@@ -1,0 +1,25 @@
+.last-news{
+    position: absolute;
+    width: 350px;
+    height: 266px;
+    top: 90px;
+    left: 1770px;
+    text-align: left;
+}
+
+.time1{
+    color: #888888;
+    padding-right: 7px;
+}
+
+.last-news p{
+    margin-bottom: 15px;
+    line-height: 25px;
+    margin-top: 15px;
+}
+
+.last-news p:hover{
+    transform: scale(1.01);
+    transition: transform 0.3s ease-out;
+    font-weight: 500;
+}

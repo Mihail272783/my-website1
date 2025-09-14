@@ -1,0 +1,191 @@
+.tag-green{
+    background-color: #68E082;
+    color: white;
+    width: 100px;
+    height: 18px;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 10px;
+    padding-top: 5px;
+}
+
+.full-news-container{
+    margin-left: 500px;
+    margin-top: 30px;
+    width: 1000px;
+}
+
+.statistic-container{
+position: absolute;
+width: 98px;
+height: 150px;
+top: 344px;
+margin: 30px;
+left:300px;
+}
+
+span{
+    color: #888888;
+}
+
+.data{
+/* 29 сентября 2020 в 10:58 */
+
+position: absolute;
+left: 620px;
+top: 105px;
+font-style: normal;
+color: #888888;
+}
+
+.statistic-container p{
+    margin: 30px;
+}
+
+.statistic-container img{
+    height: 15px;
+}
+
+.full-news-container .main-image{
+    height: 600px;
+    width: 1200px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.full-text p{
+    margin-top: 20px;
+}
+
+.full-news-container h1{
+    margin-top: 20px;
+}
+
+.user-comment-image, .subcomment-user-logo{
+    width: 80px;
+    border-radius: 50%;
+    height: 72px;
+}
+
+.name{
+    margin-top: 30px;
+    border-bottom: 1px solid lightgray;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+
+.add-container{
+    display: flex;
+}
+
+.button-container, input{
+    margin-left: 25px;
+    margin-top: 10px;
+}
+
+.button-container{
+    margin-left: 629px;
+    margin-top: 20px;
+}
+
+input{
+    border: none;
+    color: #888888;
+    font-size: 15px;
+    border-bottom: 1px solid lightgray;
+    width: 895px;
+    padding-bottom: 10px;
+}
+
+button{
+    border: none;
+    background-color: white;
+    margin-right: 20px;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.add-button{
+    background-color: rgba(255, 24, 80, 1);
+    color: white;
+    padding: 15px;
+}
+
+.added-comments-container{
+    margin-top: 20px;
+}
+
+.answer, .hide-show{
+    display: flex;
+}
+
+.hide-show{
+    color: rgba(255, 24, 80, 1);
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.hide-show  img{
+    margin-right: 8px;
+    width: 12px;
+    height: 10px;
+    margin-top: 3px;
+}
+
+.answer1{
+    margin-right: 15px;
+}
+
+.comment-text{
+    margin-bottom: 15px;
+}
+
+.answer-comment-container{
+    display: flex;
+    margin-left: 20px;
+}
+
+.answer-comment-container img{
+    width: 30px;
+    height: 25px;
+}
+
+.comment-container{
+    display: flex;
+}
+
+.username, .comment-text{
+    margin-left: 20px;
+}
+
+.answer, .hide-show{
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.comment-text{
+    margin-top: 10px;
+}
+
+.username{
+    color: black;
+    font-weight: 600;
+}
+
+.answer-comment-container1{
+    display: flex;
+}
+
+.purple-text{
+    color: rgba(255, 24, 80, 1);
+}
+
+.comment-container1{
+    margin-right: 50px;
+}
+
+input{
+    outline: none;
+}

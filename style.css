@@ -1,0 +1,146 @@
+.main-news-container .big-news-container a img{
+    width: 1100px;
+    height: 570px;
+}
+
+.main-news-container{
+    margin-left: 100px;
+    margin-top: 30px;
+}
+
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+.info-container, .statistic{
+    display: flex;
+}
+
+.data, .statistic{
+    margin-left: 20px;
+    padding-bottom: 10px;
+    color: #888888;
+}
+
+.statistic p{
+    margin-left: 20px;
+}
+
+.tag-yellow{
+    background-color: #E7C652;
+    color: white;
+    width: 134px;
+    height: 22px;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.h1p{
+    text-align: left;
+    line-height: 40px;
+    width: 800px;
+}
+
+.tag-green{
+    background-color: #68E082;
+    color: white;
+    width: 92px;
+    height: 22px;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.main-news-container .big-news-container1 a img{
+    width: 1100px;
+    height: 570px;
+}
+
+.big-news-container1{
+    margin-top: 50px;
+}
+
+.h1p p{
+    line-height: 30px;
+    margin-top: 30px;
+    font-size: 20px;
+    width: 1000px;
+}
+
+.hot-container .small-news-container{
+    position: absolute;
+    width: 500px;
+    height: 266px;
+    left: 1250px;
+    top: 100px;
+}
+
+.hot-container .small-news-container .statistic{
+    margin-left: 5px;
+}
+
+.tag-blue{
+    background-color: #609FFF;
+    color: white;
+    width: 68px;
+    height: 22px;
+    font-weight: 600;
+    font-size: 11px;
+    text-align: center;
+}
+
+.hot-container .small-news-container h2{
+    line-height: 40px;
+}
+
+.small-news-container .h2{
+    margin-bottom: 30px;
+}
+
+.hot-container .small-news-container1{
+    position: absolute;
+    width: 500px;
+    height: 266px;
+    left: 1250px;
+    top: 580px;
+}
+
+.small-news-container1 h2, .small-news-container2 h2{
+    line-height: 40px;
+}
+
+.small-news-container1 a img, .hot-container .small-news-container a img, .hot-container .small-news-container2 a img{
+    width: 450px;
+    height: 240px;
+}
+
+.hot-container .small-news-container1 .statistic, .hot-container .small-news-container2 .statistic{
+    margin-left: 5px;
+}
+
+.hot-container .small-news-container2{
+    position: absolute;
+    width: 500px;
+    height: 266px;
+    top: 410px;
+}
+
+.tag-red{
+    background-color: #F34C4C;
+    color: white;
+    width: 92px;
+    height: 22px;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 5px;
+}
+
+h1{
+    width: 1000px;
+}
